@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Registration</h1>
+
+        <form id="studentForm">
+            <label>Register Number</label>
+            <input type="text" id="regNo" required>
+
+            <label>Student Name</label>
+            <input type="text" id="studentName" required>
+
+            <label>Upload Photo</label>
+            <input type="file" id="photo" accept="image/*" required>
+
+            <button type="submit">Register Student</button>
+        </form>
+
+        <p id="message"></p>
+
+        <br>
+        <a href="attendance.html">Go to Attendance Page</a>
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+<script src="register.js"></script>
+
+</body>
+</html>
